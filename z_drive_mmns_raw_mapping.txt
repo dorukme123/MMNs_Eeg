@@ -1,0 +1,624 @@
+=== MMNs Raw File Mapping ===
+Source: Z:\Academic_perfomance\Data\EEG_behav_data
+Generated: 2026-05-18 11:56 UTC
+Format: [PatientID] visit_folder → file list
+==========================================
+
+[INP0008] посещение 5/MMNs/Raw/
+  INP0008_v1.5_MMNs_R003_23.10.23.eeg
+  INP0008_v1.5_MMNs_R003_23.10.23.vhdr
+  INP0008_v1.5_MMNs_R003_23.10.23.vmrk
+
+[INP0014] посещение 5/MMNs/Raw/
+  INP0014_v1.5_MMNs_R003_31.10.23.eeg
+  INP0014_v1.5_MMNs_R003_31.10.23.vhdr
+  INP0014_v1.5_MMNs_R003_31.10.23.vmrk
+
+[INP0019] посещение 5/MMNs/ (no Raw subfolder)
+  INP0019_v1.5_MMNs_R003_08.12.23.eeg
+  INP0019_v1.5_MMNs_R003_08.12.23.vhdr
+  INP0019_v1.5_MMNs_R003_08.12.23.vmrk
+
+[INP0036] посещение 5/MMNs/ (subfolders only: ,)
+
+[INP0037] посещение 5/MMNs/Raw/
+  INP0037_v1.5_MMNs_R003_20.10.23.eeg
+  INP0037_v1.5_MMNs_R003_20.10.23.vhdr
+  INP0037_v1.5_MMNs_R003_20.10.23.vmrk
+
+[INP0045] посещение 5/MMNs/Raw/
+  INP0045_v1.5_MMNs_Op005_Op008_Op011_17.11.23.eeg
+  INP0045_v1.5_MMNs_Op005_Op008_Op011_17.11.23.vhdr
+  INP0045_v1.5_MMNs_Op005_Op008_Op011_17.11.23.vmrk
+
+[INP0054] посещение 5/MMNs/ (no Raw subfolder)
+  INP0054_v1.5_MNNs_R003_15.11.23.eeg
+  INP0054_v1.5_MNNs_R003_15.11.23.vhdr
+  INP0054_v1.5_MNNs_R003_15.11.23.vmrk
+
+[INP0055] посещение 5/MMNs/ (no Raw subfolder)
+  INP0055_v1.5_MMNs_Op006_14.11.24.eeg
+  INP0055_v1.5_MMNs_Op006_14.11.24.vhdr
+  INP0055_v1.5_MMNs_Op006_14.11.24.vmrk
+
+[INP0057] посещение 5/MMNs/Raw/
+  INP0057_v1.5_MMNs_A002_S002_Op011_15.12.23.eeg
+  INP0057_v1.5_MMNs_A002_S002_Op011_15.12.23.vhdr
+  INP0057_v1.5_MMNs_A002_S002_Op011_15.12.23.vmrk
+
+[INP0064] посещение 5/MMNs/Raw/
+  INP0064_v1.5_MMNs_R003_05.12.23.eeg
+  INP0064_v1.5_MMNs_R003_05.12.23.vhdr
+  INP0064_v1.5_MMNs_R003_05.12.23.vmrk
+
+[INP0076] посещение 5/MMNs/ (no Raw subfolder)
+  INP0076_v1.5_MMNs_R003_25.12.23.eeg
+  INP0076_v1.5_MMNs_R003_25.12.23.vhdr
+  INP0076_v1.5_MMNs_R003_25.12.23.vmrk
+
+[INP0085] посещение 5/MMNs/Raw/
+  INP0085_v1.5_MNNs_S002_04.02.24.eeg
+  INP0085_v1.5_MNNs_S002_04.02.24.vhdr
+  INP0085_v1.5_MNNs_S002_04.02.24.vmrk
+
+[INP0086] посещение 5 визит 1/MMNs/Raw/
+  INP0086_v1.5_MMNs_S002_27.12.23.eeg
+  INP0086_v1.5_MMNs_S002_27.12.23.vhdr
+  INP0086_v1.5_MMNs_S002_27.12.23.vmrk
+
+[INP0086] посещение 5 визит 2/MMNs/Raw/
+  INP0086_v2.5_MMNs_Op014_23.06.25.eeg
+  INP0086_v2.5_MMNs_Op014_23.06.25.vhdr
+  INP0086_v2.5_MMNs_Op014_23.06.25.vmrk
+
+[INP0089] посещение 5/MMNs/ (no Raw subfolder)
+  INP0089_v1.5_MNNs_S002_01.02.24.eeg
+  INP0089_v1.5_MNNs_S002_01.02.24.vhdr
+  INP0089_v1.5_MNNs_S002_01.02.24.vmrk
+
+[INP0089_RNS004] посещение 5/MMNs/Raw/
+  INP0089_RNS004_v1.5_MMNs_Op013_15.08.2025.eeg
+  INP0089_RNS004_v1.5_MMNs_Op013_15.08.2025.vhdr
+  INP0089_RNS004_v1.5_MMNs_Op013_15.08.2025.vmrk
+
+[INP0090] посещение 5 2024/MMNs/Raw/ (EMPTY)
+
+[INP0090] посещение 5 2025/MMNs/Raw/
+  INP0090_v1.5_MMNs_Op014_08.06.25.eeg
+  INP0090_v1.5_MMNs_Op014_08.06.25.vhdr
+  INP0090_v1.5_MMNs_Op014_08.06.25.vmrk
+
+[INP0091] посещение 5/MMNs/ (no Raw subfolder)
+  INP0091_v1.5_MMNs_S002_21.12.23.eeg
+  INP0091_v1.5_MMNs_S002_21.12.23.vhdr
+  INP0091_v1.5_MMNs_S002_21.12.23.vmrk
+
+[INP0092] посещение 5/MMNs/Raw/
+  INP0092_v1.5_MMNs_R003_05.04.24.eeg
+  INP0092_v1.5_MMNs_R003_05.04.24.vhdr
+  INP0092_v1.5_MMNs_R003_05.04.24.vmrk
+
+[INP0093] посещение 5 2025/MMNs/Raw/
+  INP0093_v1.5_MMNs_Op012_02.07.2025_wh.eeg
+  INP0093_v1.5_MMNs_Op012_02.07.2025_wh.vhdr
+  INP0093_v1.5_MMNs_Op012_02.07.2025_wh.vmrk
+
+[INP0096] посещение 5 2025/MMNs/Raw/
+  INP0096_v1.5_MMNs_Op013_22.07.2025.eeg
+  INP0096_v1.5_MMNs_Op013_22.07.2025.vhdr
+  INP0096_v1.5_MMNs_Op013_22.07.2025.vmrk
+
+[INP0096] посещение 5/MMNs/Raw/
+  INP0096_v1.5_MMNs_R003_12.03.24.eeg
+  INP0096_v1.5_MMNs_R003_12.03.24.vhdr
+  INP0096_v1.5_MMNs_R003_12.03.24.vmrk
+
+[INP0100] посещение 5/MMNs/Raw/
+  INP0100_v1.5_MMNs_R003_13.03.24.eeg
+  INP0100_v1.5_MMNs_R003_13.03.24.vhdr
+  INP0100_v1.5_MMNs_R003_13.03.24.vmrk
+
+[INP0101] посещение 5/MMNs/Raw/
+  INP0101_v1.5_MNNs_R003_18.03.24.eeg
+  INP0101_v1.5_MNNs_R003_18.03.24.vhdr
+  INP0101_v1.5_MNNs_R003_18.03.24.vmrk
+
+[INP0101_RNS046] посещение 5/MMNs/Raw/
+  INP0101_RNS046_v1.5_MMNs_Op013_28.08.2025.eeg
+  INP0101_RNS046_v1.5_MMNs_Op013_28.08.2025.vhdr
+  INP0101_RNS046_v1.5_MMNs_Op013_28.08.2025.vmrk
+
+[INP0102] посещение 5/MMNs/Raw/
+  INP0102_v1.5_MMNs_S002_15.04.24.eeg
+  INP0102_v1.5_MMNs_S002_15.04.24.vhdr
+  INP0102_v1.5_MMNs_S002_15.04.24.vmrk
+
+[INP0103] посещение 5/MMNs/Raw/
+  INP0103_v1.5_MMNs_S002_19.04.24.eeg
+  INP0103_v1.5_MMNs_S002_19.04.24.vhdr
+  INP0103_v1.5_MMNs_S002_19.04.24.vmrk
+
+[INP0104] посещение 5 2/MMNs/ (subfolders only: ,)
+
+[INP0104] посещение 5/MMNs/Raw/
+  INP0104_v1.5_MMNs_S002_04.04.24.eeg
+  INP0104_v1.5_MMNs_S002_04.04.24.vhdr
+  INP0104_v1.5_MMNs_S002_04.04.24.vmrk
+
+[INP0106] посещение 5/MMNs/Raw/
+  INP0106_v1.5_MMNs_S002_23.04.24.eeg
+  INP0106_v1.5_MMNs_S002_23.04.24.vhdr
+  INP0106_v1.5_MMNs_S002_23.04.24.vmrk
+
+[INP0107] посещение 5/MMNs/Raw/
+  INP0107_v1.5_MMNs_S002_21.11.24.eeg
+  INP0107_v1.5_MMNs_S002_21.11.24.vhdr
+  INP0107_v1.5_MMNs_S002_21.11.24.vmrk
+
+[INP0109] посещение 5/MMNs/Raw/
+  INP0109_v1.5_MNNs_S002_29.03.24.eeg
+  INP0109_v1.5_MNNs_S002_29.03.24.vhdr
+  INP0109_v1.5_MNNs_S002_29.03.24.vmrk
+
+[INP0110] посещение 5/MMNs/Raw/
+  INP0110_v1.5_MMNs_S002_13.05.24.eeg
+  INP0110_v1.5_MMNs_S002_13.05.24.vhdr
+  INP0110_v1.5_MMNs_S002_13.05.24.vmrk
+
+[INP0112] посещение 5 2/MMNs/Raw/
+  INP0112_v1.5_MMNs_Op013_14.07.2025.eeg
+  INP0112_v1.5_MMNs_Op013_14.07.2025.eeg-info.json
+  INP0112_v1.5_MMNs_Op013_14.07.2025.vhdr
+  INP0112_v1.5_MMNs_Op013_14.07.2025.vhdr-info.json
+  INP0112_v1.5_MMNs_Op013_14.07.2025.vmrk
+  INP0112_v1.5_MMNs_Op013_14.07.2025.vmrk-info.json
+
+[INP0112] посещение 5/MMNs/Raw/
+  INP0112_v1.5_MNNs_S002_23.05.24.eeg
+  INP0112_v1.5_MNNs_S002_23.05.24.vhdr
+  INP0112_v1.5_MNNs_S002_23.05.24.vmrk
+
+[INP0113] посещение 5/MMNs/Raw/
+  INP0113_v1.5_MMNs_S002_16.04.24.eeg
+  INP0113_v1.5_MMNs_S002_16.04.24.vhdr
+  INP0113_v1.5_MMNs_S002_16.04.24.vmrk
+
+[INP0115] посещение 5 2025 г/MMNs/Raw/
+  INP0115_v1.5_MMNs_Op013_02.11.2025.eeg
+  INP0115_v1.5_MMNs_Op013_02.11.2025.vhdr
+  INP0115_v1.5_MMNs_Op013_02.11.2025.vmrk
+
+[INP0115] посещение 5/MMNs/Raw/
+  INP0115_v1.5_MMNs_S002_28.05.24.eeg
+  INP0115_v1.5_MMNs_S002_28.05.24.vhdr
+  INP0115_v1.5_MMNs_S002_28.05.24.vmrk
+
+[INP0116] посещение 5/MMNs/Raw/
+  INP0116_v1.5_MMNs_S002_14.06.24.eeg
+  INP0116_v1.5_MMNs_S002_14.06.24.vhdr
+  INP0116_v1.5_MMNs_S002_14.06.24.vmrk
+
+[INP0117] посещение 5/MMNs/Raw/
+  INP0117_v1.5_MMNs_S002_26.04.24.eeg
+  INP0117_v1.5_MMNs_S002_26.04.24.vhdr
+  INP0117_v1.5_MMNs_S002_26.04.24.vmrk
+
+[INP0118] посещение 5/MMNs/Raw/
+  INP0118_v1.5_MMNs_S002_25.04.24.eeg
+  INP0118_v1.5_MMNs_S002_25.04.24.vhdr
+  INP0118_v1.5_MMNs_S002_25.04.24.vmrk
+
+[INP0122] посещение 5 2025/MMNs/Raw/
+  INP0122_v1.5_MMNs_Op012_14.07.2025.eeg
+  INP0122_v1.5_MMNs_Op012_14.07.2025.vhdr
+  INP0122_v1.5_MMNs_Op012_14.07.2025.vmrk
+
+[INP0122] посещение 5/MMNs/Raw/
+  INP0122_v1.5_MMNs_S002_02.05.24.eeg
+  INP0122_v1.5_MMNs_S002_02.05.24.vhdr
+  INP0122_v1.5_MMNs_S002_02.05.24.vmrk
+
+[INP0123] посещение 5/MMNs/Raw/
+  INP0123_v1.5_MMNs_S002_20.05.24.eeg
+  INP0123_v1.5_MMNs_S002_20.05.24.vhdr
+  INP0123_v1.5_MMNs_S002_20.05.24.vmrk
+
+[INP0125] посещение 5/MMNs/Raw/
+  INP0125_v1.5_MNNs_S002_30.05.24.eeg
+  INP0125_v1.5_MNNs_S002_30.05.24.vhdr
+  INP0125_v1.5_MNNs_S002_30.05.24.vmrk
+
+[INP0126] посещение 5/MMNs/Raw/
+  INP0126_v1.5_MMNs_S002_14.10.24.eeg
+  INP0126_v1.5_MMNs_S002_14.10.24.vhdr
+  INP0126_v1.5_MMNs_S002_14.10.24.vmrk
+
+[INP0127] посещение 5 2025/MMNs/Raw/
+  INP0127_v1.5_MMNs_Op012_09.07.2025.eeg
+  INP0127_v1.5_MMNs_Op012_09.07.2025.vhdr
+  INP0127_v1.5_MMNs_Op012_09.07.2025.vmrk
+
+[INP0127] посещение 5/MMNs/Raw/
+  INP0127_v1.5_MMNs_S002_13.06.24.eeg
+  INP0127_v1.5_MMNs_S002_13.06.24.vhdr
+  INP0127_v1.5_MMNs_S002_13.06.24.vmrk
+
+[INP0128] посещение 5/MMNs/Raw/
+  INP0128_v1.5_MMNs_S002_14.10.24.eeg
+  INP0128_v1.5_MMNs_S002_14.10.24.vhdr
+  INP0128_v1.5_MMNs_S002_14.10.24.vmrk
+
+[INP0129] посещение 5/MMNs/Raw/
+  INP0129_v1.5_MMNs_S002_20.06.24.eeg
+  INP0129_v1.5_MMNs_S002_20.06.24.vhdr
+  INP0129_v1.5_MMNs_S002_20.06.24.vmrk
+
+[INP0131] посещение 5 визит 1/MMNs/Raw/
+  INP0131_v1.5_MMNs_S002_04.06.24.eeg
+  INP0131_v1.5_MMNs_S002_04.06.24.vhdr
+  INP0131_v1.5_MMNs_S002_04.06.24.vmrk
+
+[INP0131] посещение 5 визит 2/MMNs/Raw/
+  INP0131_v1.5_MMNs_Op013_24.07.2025.eeg
+  INP0131_v1.5_MMNs_Op013_24.07.2025.vhdr
+  INP0131_v1.5_MMNs_Op013_24.07.2025.vmrk
+
+[INP0135] посещение 5/MMNs/Raw/
+  INP0135_v1.5_MMNs_S002_21.06.24.eeg
+  INP0135_v1.5_MMNs_S002_21.06.24.vhdr
+  INP0135_v1.5_MMNs_S002_21.06.24.vmrk
+
+[INP0136] посещение 5/MMNs/Raw/
+  INP0136_v1.5_MMNs_S002_07.05.24.eeg
+  INP0136_v1.5_MMNs_S002_07.05.24.vhdr
+  INP0136_v1.5_MMNs_S002_07.05.24.vmrk
+
+[INP0137] посещение 5/MMNs/Raw/
+  INP0137_v1.5_MMNs_S002_07.11.24.eeg
+  INP0137_v1.5_MMNs_S002_07.11.24.vhdr
+  INP0137_v1.5_MMNs_S002_07.11.24.vmrk
+
+[INP0138] посещение 5/MMNs/Raw/
+  INP0138_v1.5_MMNs_S002_05.11.24.eeg
+  INP0138_v1.5_MMNs_S002_05.11.24.vhdr
+  INP0138_v1.5_MMNs_S002_05.11.24.vmrk
+
+[INP0140] посещение 5/MMNs/Raw/
+  INP0140_v1.5_MMNs_Op013_26.07.2025.eeg
+  INP0140_v1.5_MMNs_Op013_26.07.2025.vhdr
+  INP0140_v1.5_MMNs_Op013_26.07.2025.vmrk
+
+[INP0144] посещение 5/MMNs/Raw/
+  INP0144_v1.5_MMNs_S002_21.10.24.eeg
+  INP0144_v1.5_MMNs_S002_21.10.24.vhdr
+  INP0144_v1.5_MMNs_S002_21.10.24.vmrk
+
+[INP0145] посещение 5/MMNs/Raw/
+  INP0145_v1.5_MMNs_S002_28.10.24.eeg
+  INP0145_v1.5_MMNs_S002_28.10.24.vhdr
+  INP0145_v1.5_MMNs_S002_28.10.24.vmrk
+
+[INP0146] посещение 5/MMNs/Raw/
+  INP0146_v1.5_MMNs_Op013_03.03.2025.eeg
+  INP0146_v1.5_MMNs_Op013_03.03.2025.vhdr
+  INP0146_v1.5_MMNs_Op013_03.03.2025.vmrk
+
+[INP0147] посещение 5/MMNs/Raw/
+  INP0147_v1.5_MMNs_S002_07.10.24.eeg
+  INP0147_v1.5_MMNs_S002_07.10.24.vhdr
+  INP0147_v1.5_MMNs_S002_07.10.24.vmrk
+
+[INP0148] посещение 5/MMNs/Raw/
+  INP0148_v1.5_MMNs_S002_17.10.24.eeg
+  INP0148_v1.5_MMNs_S002_17.10.24.vhdr
+  INP0148_v1.5_MMNs_S002_17.10.24.vmrk
+
+[INP0149] посещение 5/MMNs/Raw/
+  INP0149_v1.5_MMNs_S002_06.03.25.eeg
+  INP0149_v1.5_MMNs_S002_06.03.25.vhdr
+  INP0149_v1.5_MMNs_S002_06.03.25.vmrk
+
+[INP0150] посещение 5/MMNs/Raw/
+  INP0150_v1.5_MMNs_S002_15.11.24.eeg
+  INP0150_v1.5_MMNs_S002_15.11.24.vhdr
+  INP0150_v1.5_MMNs_S002_15.11.24.vmrk
+
+[INP0151] посещение 5/MMNs/Raw/
+  INP0151_v1.5_MMNs_Op013_16.03.2025.eeg
+  INP0151_v1.5_MMNs_Op013_16.03.2025.vhdr
+  INP0151_v1.5_MMNs_Op013_16.03.2025.vmrk
+
+[INP0152] посещение 5/MMNs/Raw/
+  INP0152_v1.5_MMNs_S002_15.10.24.eeg
+  INP0152_v1.5_MMNs_S002_15.10.24.vhdr
+  INP0152_v1.5_MMNs_S002_15.10.24.vmrk
+
+[INP0154] посещение 5/MMNs/Raw/
+  INP0154_v1.5_MMNs_S002_07.11.24.eeg
+  INP0154_v1.5_MMNs_S002_07.11.24.vhdr
+  INP0154_v1.5_MMNs_S002_07.11.24.vmrk
+
+[INP0156] посещение 5/MMNs/Raw/
+  INP0156_v1.5_MMNs_S002_31.10.24.eeg
+  INP0156_v1.5_MMNs_S002_31.10.24.vhdr
+  INP0156_v1.5_MMNs_S002_31.10.24.vmrk
+
+[INP0157] посещение 5/MMNs/Raw/
+  INP0157_v1.5_MMNs_Op012_04.08.2025.eeg
+  INP0157_v1.5_MMNs_Op012_04.08.2025.vhdr
+  INP0157_v1.5_MMNs_Op012_04.08.2025.vmrk
+
+[INP0160] посещение 5/MMNs/Raw/
+  INP0160_v1.5_MMNs_Op013_30.07.2025.eeg
+  INP0160_v1.5_MMNs_Op013_30.07.2025.vhdr
+  INP0160_v1.5_MMNs_Op013_30.07.2025.vmrk
+
+[INP0161] посещение 5/MMNs/Raw/
+  INP0161_v1.5_MMNs_Op014_04.06.25.eeg
+  INP0161_v1.5_MMNs_Op014_04.06.25.vhdr
+  INP0161_v1.5_MMNs_Op014_04.06.25.vmrk
+
+[INP0163] посещение 5/MMNs/Raw/
+  INP0163_v1.5_MMNs_S002_25.11.24.eeg
+  INP0163_v1.5_MMNs_S002_25.11.24.vhdr
+  INP0163_v1.5_MMNs_S002_25.11.24.vmrk
+
+[INP0164] посещение 5/MMNs/Raw/
+  INP0164_v1.5_MMNs_S002_18.11.24.eeg
+  INP0164_v1.5_MMNs_S002_18.11.24.vhdr
+  INP0164_v1.5_MMNs_S002_18.11.24.vmrk
+
+[INP0165] посещение 5/MMNs/Raw/
+  INP0165_v1.5_MMNs_Op013_15.03.2025.eeg
+  INP0165_v1.5_MMNs_Op013_15.03.2025.vhdr
+  INP0165_v1.5_MMNs_Op013_15.03.2025.vmrk
+
+[INP0166] посещение 5/MMNs/Raw/
+  INP0166_v1.5_MMNs_Op013_16.03.2025.eeg
+  INP0166_v1.5_MMNs_Op013_16.03.2025.vhdr
+  INP0166_v1.5_MMNs_Op013_16.03.2025.vmrk
+
+[INP0168] посещение 5/MMNs/Raw/
+  INP0168_v1.5_MNNs_Op013_04.03.2025.eeg
+  INP0168_v1.5_MNNs_Op013_04.03.2025.vhdr
+  INP0168_v1.5_MNNs_Op013_04.03.2025.vmrk
+
+[INP0172] посещение 5/MMNs/Raw/
+  INP0172_v1.5_MMNs_Op013_08.03.2025.eeg
+  INP0172_v1.5_MMNs_Op013_08.03.2025.vhdr
+  INP0172_v1.5_MMNs_Op013_08.03.2025.vmrk
+
+[INP0173] посещение 5/MMNs/Raw/
+  INP0173_v1.5_MMNs_Op012_26.05.2025.eeg
+  INP0173_v1.5_MMNs_Op012_26.05.2025.vhdr
+  INP0173_v1.5_MMNs_Op012_26.05.2025.vmrk
+
+[INP0174] посещение 5/MMNs/Raw/
+  INP0174_v1.5_MMNs_Op13_06.03.2025.eeg
+  INP0174_v1.5_MMNs_Op13_06.03.2025.vhdr
+  INP0174_v1.5_MMNs_Op13_06.03.2025.vmrk
+
+[INP0175] посещение 5/MMNs/Raw/
+  INP0175_v1.5_MMNs_S002_12.03.25.eeg
+  INP0175_v1.5_MMNs_S002_12.03.25.vhdr
+  INP0175_v1.5_MMNs_S002_12.03.25.vmrk
+
+[INP0177] посещение 5/MMNs/Raw/
+  INP0177_v1.5_MMNs_Op012_15.03.2025.eeg
+  INP0177_v1.5_MMNs_Op012_15.03.2025.vhdr
+  INP0177_v1.5_MMNs_Op012_15.03.2025.vmrk
+
+[INP0179] посещение 5/MMNs/Raw/
+  INP0179_v1.5_MMNs_S002_18.03.25.eeg
+  INP0179_v1.5_MMNs_S002_18.03.25.vhdr
+  INP0179_v1.5_MMNs_S002_18.03.25.vmrk
+
+[INP0180] посещение 5/MMNs/Raw/
+  INP0190_v1.5_MMNs_Op014_29.05.2025.eeg
+  INP0190_v1.5_MMNs_Op014_29.05.2025.vhdr
+  INP0190_v1.5_MMNs_Op014_29.05.2025.vmrk
+
+[INP0185] посещение 5/MMNs/Raw/
+  INP0185_v1.5_MMNs_Op014_05.06.25.eeg
+  INP0185_v1.5_MMNs_Op014_05.06.25.vhdr
+  INP0185_v1.5_MMNs_Op014_05.06.25.vmrk
+
+[INP0186] посещение 5/MMNs/Raw/
+  INP0186_v1.5_MMNs_Op013_16.03.2025.eeg
+  INP0186_v1.5_MMNs_Op013_16.03.2025.vhdr
+  INP0186_v1.5_MMNs_Op013_16.03.2025.vmrk
+
+[INP0187] посещение 5/MMNs/Raw/ (EMPTY)
+
+[INP0188] посещение 5/MMNs/Raw/
+  INP0188_v1.5_MMNs_Op13_22.05.2025.eeg
+  INP0188_v1.5_MMNs_Op13_22.05.2025.vhdr
+  INP0188_v1.5_MMNs_Op13_22.05.2025.vmrk
+
+[INP0189] посещение 5/MMNs/Raw/
+  INP0189_v1.5_MMN_Op013_16.05.2025.eeg
+  INP0189_v1.5_MMN_Op013_16.05.2025.vhdr
+  INP0189_v1.5_MMN_Op013_16.05.2025.vmrk
+
+[INP0190] посещение 5/MMNs/Raw/
+  INP0190_v1.5_MMNs_Op014_28.05.2025.eeg
+  INP0190_v1.5_MMNs_Op014_28.05.2025.vhdr
+  INP0190_v1.5_MMNs_Op014_28.05.2025.vmrk
+
+[INP0191] посещение 5/MMNs/Raw/
+  INP0191_v1.5_MMNs_Op013_01.11.2025.eeg
+  INP0191_v1.5_MMNs_Op013_01.11.2025.vhdr
+  INP0191_v1.5_MMNs_Op013_01.11.2025.vmrk
+
+[INP0192] посещение 5/MMNs/Raw/
+  INP0192_v1.5_MMNs_Op013_01.11.2025.eeg
+  INP0192_v1.5_MMNs_Op013_01.11.2025.vhdr
+  INP0192_v1.5_MMNs_Op013_01.11.2025.vmrk
+
+[INP0193] посещение 5/MMNs/Raw/
+  INP0193_v1.5_MMNs_Op013_03.08.2025.eeg
+  INP0193_v1.5_MMNs_Op013_03.08.2025.vhdr
+  INP0193_v1.5_MMNs_Op013_03.08.2025.vmrk
+
+[INP0194] посещение 5/MMNs/Raw/
+  INP0194_v1.5_MMNs_S002_24.03.25.eeg
+  INP0194_v1.5_MMNs_S002_24.03.25.vhdr
+  INP0194_v1.5_MMNs_S002_24.03.25.vmrk
+
+[INP0196] посещение 5/MMNs/Raw/
+  INP0196_v1.5_MMNs_S002_19.03.25.eeg
+  INP0196_v1.5_MMNs_S002_19.03.25.vhdr
+  INP0196_v1.5_MMNs_S002_19.03.25.vmrk
+
+[INP0198] посещение 5/MMNs/Raw/
+  INP0198_v1.5_MMNs_Op014_07.06.25.eeg
+  INP0198_v1.5_MMNs_Op014_07.06.25.vhdr
+  INP0198_v1.5_MMNs_Op014_07.06.25.vmrk
+
+[INP0200] посещение 5/MMNs/Raw/
+  INP0189_v1.5_MMN_Op013_16.05.2025.eeg
+  INP0189_v1.5_MMN_Op013_16.05.2025.vhdr
+  INP0189_v1.5_MMN_Op013_16.05.2025.vmrk
+  INP0200_v1.5_MNNs_Op014_18.05.25.eeg
+  INP0200_v1.5_MNNs_Op014_18.05.25.vhdr
+  INP0200_v1.5_MNNs_Op014_18.05.25.vmrk
+
+[RNS001] посещение 1/MMNs/Raw/
+  RNS001_v1_MMNs_Op012_09.06.2025.eeg
+  RNS001_v1_MMNs_Op012_09.06.2025.vhdr
+  RNS001_v1_MMNs_Op012_09.06.2025.vmrk
+
+[RNS001] посещение 2/MMNs/Raw/
+  RNS002_v1_MMNs_Op012_06.06.2025.eeg
+  RNS002_v1_MMNs_Op012_06.06.2025.vhdr
+  RNS002_v1_MMNs_Op012_06.06.2025.vmrk
+
+[RNS002] посещение 1/MMNs/Raw/
+  RNS002_v1_MMNs_Op012_06.06.2025.eeg
+  RNS002_v1_MMNs_Op012_06.06.2025.vhdr
+  RNS002_v1_MMNs_Op012_06.06.2025.vmrk
+
+[RNS002] посещение 2/MMNs/Raw/ (EMPTY)
+
+[RNS006] посещение 1/MMNs/Raw/
+  RNS006_v2_MMNs_Op013_24.01.2026.eeg
+  RNS006_v2_MMNs_Op013_24.01.2026.vhdr
+  RNS006_v2_MMNs_Op013_24.01.2026.vmrk
+
+[RNS007] посещение 1/MMNs/Raw/
+  RNS007_v1_MMNs_Op012_04.08.2025.eeg
+  RNS007_v1_MMNs_Op012_04.08.2025.vhdr
+  RNS007_v1_MMNs_Op012_04.08.2025.vmrk
+
+[RNS010] посещение 1/MMNs/Raw/
+  RNS010_v1_MMNs_Op012_16.06.2025_wh.eeg
+  RNS010_v1_MMNs_Op012_16.06.2025_wh.vhdr
+  RNS010_v1_MMNs_Op012_16.06.2025_wh.vmrk
+
+[RNS013] посещение 1/MMNs/Raw/
+  RNS013_v1_MMNs_wh_Op014_15.06.25.eeg
+  RNS013_v1_MMNs_wh_Op014_15.06.25.vhdr
+  RNS013_v1_MMNs_wh_Op014_15.06.25.vmrk
+
+[RNS017] посещение 1/MMNs/Raw/
+  RNS017_v1_MMNs_Op014_10.06.25.eeg
+  RNS017_v1_MMNs_Op014_10.06.25.vhdr
+  RNS017_v1_MMNs_Op014_10.06.25.vmrk
+
+[RNS017] посещение 2/MMNs/Raw/
+  RNS002_v1_MMNs_Op012_06.06.2025.eeg
+  RNS002_v1_MMNs_Op012_06.06.2025.vhdr
+  RNS002_v1_MMNs_Op012_06.06.2025.vmrk
+
+[RNS018] посещение 1/MMNs/Raw/
+  RNS018_v1_MMNs_Op012_19.07.2025.eeg
+  RNS018_v1_MMNs_Op012_19.07.2025.vhdr
+  RNS018_v1_MMNs_Op012_19.07.2025.vmrk
+
+[RNS023] посещение 1/MMNs/Raw/ (EMPTY)
+
+[RNS033] посещение 1/MMNs/Raw/
+  RNS033_v1_MMNs_Op013_10.02.2026.eeg
+  RNS033_v1_MMNs_Op013_10.02.2026.vhdr
+  RNS033_v1_MMNs_Op013_10.02.2026.vmrk
+
+[RNS036] посещение 1/MMNs/Raw/
+  RNS036_v1_MMNs_Op012_04.07.2025_wh.eeg
+  RNS036_v1_MMNs_Op012_04.07.2025_wh.vhdr
+  RNS036_v1_MMNs_Op012_04.07.2025_wh.vmrk
+  RNS036_v1_MMNs_Op013_27.01.2026.eeg
+  RNS036_v1_MMNs_Op013_27.01.2026.vhdr
+  RNS036_v1_MMNs_Op013_27.01.2026.vmrk
+
+[RNS037] посещение 1/MMNs/Raw/
+  RNS037_v1_MMNs_Op013_10.09.2025.eeg
+  RNS037_v1_MMNs_Op013_10.09.2025.vhdr
+  RNS037_v1_MMNs_Op013_10.09.2025.vmrk
+
+[RNS044] посещение 1/MMNs/Raw/
+  RNS044_v1_MMNs_Op013_07.09.2025.eeg
+  RNS044_v1_MMNs_Op013_07.09.2025.vhdr
+  RNS044_v1_MMNs_Op013_07.09.2025.vmrk
+
+[RNS045] посещение 1/MMNs/Raw/
+  RNS045_v1_MMNs_Op012_30.08.2025.eeg
+  RNS045_v1_MMNs_Op012_30.08.2025.vhdr
+  RNS045_v1_MMNs_Op012_30.08.2025.vmrk
+
+[RNS048] посещение 1/MMNs/Raw/
+  RNS048_v1_MMNs_Op013_05.09.2025.eeg
+  RNS048_v1_MMNs_Op013_05.09.2025.vhdr
+  RNS048_v1_MMNs_Op013_05.09.2025.vmrk
+
+[RNS050] посещение 1/MMNs/Raw/
+  RNS050_v1_MMNs_Op013_29.11.2025.eeg
+  RNS050_v1_MMNs_Op013_29.11.2025.vhdr
+  RNS050_v1_MMNs_Op013_29.11.2025.vmrk
+
+[RNS051] посещение 1/MMNs/Raw/
+  RNS051_v1_MMNs_Op013_11.10.2025.eeg
+  RNS051_v1_MMNs_Op013_11.10.2025.vhdr
+  RNS051_v1_MMNs_Op013_11.10.2025.vmrk
+
+[RNS052] посещение 1/MMNs/Raw/
+  RNS052_v1_MMNs_Op013_11.10.2025.eeg
+  RNS052_v1_MMNs_Op013_11.10.2025.vhdr
+  RNS052_v1_MMNs_Op013_11.10.2025.vmrk
+
+[RNS054] посещение 1/MMNs/Raw/
+  RNS054_v1_MMNs_Op013_11.10.2025.eeg
+  RNS054_v1_MMNs_Op013_11.10.2025.vhdr
+  RNS054_v1_MMNs_Op013_11.10.2025.vmrk
+
+[RNS057] посещение 1/MMNs/Raw/
+  RNS057_v1_MMNs_Op013_22.11.2025.eeg
+  RNS057_v1_MMNs_Op013_22.11.2025.vhdr
+  RNS057_v1_MMNs_Op013_22.11.2025.vmrk
+
+[RNS058] посещение 1/MMNs/Raw/
+  RNS058_v1_MMNs_op013_22.11.2025.eeg
+  RNS058_v1_MMNs_op013_22.11.2025.vhdr
+  RNS058_v1_MMNs_op013_22.11.2025.vmrk
+
+[RNS060] посещение 1/MMNs/Raw/
+  RNS060_v1_MMNs_Op013_29.11.2025.eeg
+  RNS060_v1_MMNs_Op013_29.11.2025.vhdr
+  RNS060_v1_MMNs_Op013_29.11.2025.vmrk
+
+[RNS061] посещение 1/MMNs/Raw/
+  RNS061_v1_MMNs_Op013_24.01.2026.eeg
+  RNS061_v1_MMNs_Op013_24.01.2026.vhdr
+  RNS061_v1_MMNs_Op013_24.01.2026.vmrk
+
+[RNS063] посещение 1/MMNs/Raw/
+  RNS063_v1_MMNs_Op013_26.02.2026.eeg
+  RNS063_v1_MMNs_Op013_26.02.2026.vhdr
+  RNS063_v1_MMNs_Op013_26.02.2026.vmrk
+
+[RNS065] посещение 1/MMNs/Raw/
+  RNS065_v1_MMNs_Op013_29.01.2026.eeg
+  RNS065_v1_MMNs_Op013_29.01.2026.vhdr
+  RNS065_v1_MMNs_Op013_29.01.2026.vmrk
+
+==========================================
+TOTAL: 113 patients with MMNs data, 366 raw files
