@@ -161,6 +161,79 @@ def prepare_channels(raw, logger):
 
     return raw
 
+
+# ── Bad Channel Detection ──────────────────────────────────────────────────
+
+def detect_bad_channels(raw, logger):
+    """Detect bad EEG channels using variance and per-segment amplitude.
+
+    Two criteria:
+      1. Robust z-score on per-channel variance (z > 5 = noisy, var < 1% median = flat)
+      2. Channels exceeding ±150 µV in >50% of 1-second segments
+
+    Detected channels are added to raw.info['bads'].
+    """
+    eeg_picks = mne.pick_types(raw.info, eeg=True, exclude=[])
+    all_eeg_names = [raw.ch_names[i] for i in eeg_picks]
+    all_data = raw.get_data(picks=eeg_picks)
+
+    # Only check channels with montage positions (needed for interpolation)
+    valid_mask = [np.any(raw.info['chs'][p]['loc'][:3] != 0) for p in eeg_picks]
+    eeg_ch_names = [ch for ch, v in zip(all_eeg_names, valid_mask) if v]
+    data = all_data[valid_mask]
+
+    if not eeg_ch_names:
+        logger.info('No channels with montage positions to check')
+        return []
+
+    bad_chs = set()
+
+    # --- Method 1: Variance-based (persistently noisy or flat) ---
+    ch_var = np.var(data, axis=1)
+    median_var = np.median(ch_var)
+    mad_var = np.median(np.abs(ch_var - median_var))
+
+    if mad_var > 0:
+        z_scores = 0.6745 * (ch_var - median_var) / mad_var
+        for i, ch in enumerate(eeg_ch_names):
+            if z_scores[i] > 5.0:
+                bad_chs.add(ch)
+                logger.info(f'  Bad channel (high variance): {ch} '
+                            f'(z={z_scores[i]:.1f})')
+            elif ch_var[i] < median_var * 0.01:
+                bad_chs.add(ch)
+                logger.info(f'  Bad channel (flat): {ch}')
+
+    # --- Method 2: Segment-based (channels spiking in >50% of segments) ---
+    sfreq = raw.info['sfreq']
+    segment_len = int(sfreq)
+    n_segments = data.shape[1] // segment_len
+    threshold = 150e-6
+
+    if n_segments > 0:
+        seg_data = data[:, :n_segments * segment_len].reshape(
+            len(eeg_ch_names), n_segments, segment_len)
+        exceeds = np.any(np.abs(seg_data) > threshold, axis=2)
+        bad_pct = exceeds.mean(axis=1) * 100
+
+        for i, ch in enumerate(eeg_ch_names):
+            if ch in bad_chs:
+                continue
+            if bad_pct[i] > 50:
+                bad_chs.add(ch)
+                logger.info(f'  Bad channel (>50% segments artifacted): {ch} '
+                            f'({bad_pct[i]:.0f}%)')
+
+    bad_list = sorted(bad_chs)
+    if bad_list:
+        raw.info['bads'] = list(set(raw.info.get('bads', []) + bad_list))
+        logger.warning(f'Bad channels detected ({len(bad_list)}): {bad_list}')
+    else:
+        logger.info('No bad channels detected')
+
+    return bad_list
+
+
 # ── Event Mapping ────────────────────────────────────────────────────────────
 
 def build_event_id(annotations_event_id):
@@ -372,32 +445,38 @@ def plot_mmn_laterality_table(metrics, mmn_name):
 def compute_raw_artifact_pct(raw, logger):
     """Estimate percentage of 1-second raw data segments with artifacts.
 
-    Checks amplitude exceeding ±150 uV in EEG channels.
+    A segment is artifacted when >10% of non-bad EEG channels exceed
+    ±150 µV (minimum 2 channels). This prevents isolated noisy channels
+    from inflating the metric — only widespread artifacts are counted.
     """
     eeg_picks = mne.pick_types(raw.info, eeg=True, exclude='bads')
     data = raw.get_data(picks=eeg_picks)
+    n_channels = data.shape[0]
     sfreq = raw.info['sfreq']
-    n_samples = data.shape[1]
-    segment_len = int(sfreq)  # 1-second segments
+    segment_len = int(sfreq)
+    n_segments = data.shape[1] // segment_len
 
-    n_segments = n_samples // segment_len
-    if n_segments == 0:
+    if n_segments == 0 or n_channels == 0:
         return 0.0
 
-    bad_segments = 0
-    threshold = 150e-6  # 150 uV in Volts
-    for i in range(n_segments):
-        seg = data[:, i * segment_len:(i + 1) * segment_len]
-        if np.any(np.abs(seg) > threshold):
-            bad_segments += 1
+    threshold = 150e-6
+    min_bad_chs = max(2, int(np.ceil(n_channels * 0.10)))
+
+    seg_data = data[:, :n_segments * segment_len].reshape(
+        n_channels, n_segments, segment_len)
+    exceeds = np.any(np.abs(seg_data) > threshold, axis=2)
+    n_bad_chs_per_seg = exceeds.sum(axis=0)
+    bad_segments = int((n_bad_chs_per_seg >= min_bad_chs).sum())
 
     pct = (bad_segments / n_segments) * 100
     logger.info(f'  Raw artifact estimate: {bad_segments}/{n_segments} '
-                f'segments ({pct:.1f}%)')
+                f'segments ({pct:.1f}%) '
+                f'[>={min_bad_chs}/{n_channels} channels criterion]')
     return pct
 
 
-def run_qc_checks(raw, epochs, n_dropped, patient_id, logger):
+def run_qc_checks(raw, epochs, n_dropped, patient_id, logger,
+                   bad_channels=None):
     """Run QC checks per Tech Work §6 criteria.
 
     Returns dict with qc_pass (bool) and individual check results.
@@ -407,6 +486,10 @@ def run_qc_checks(raw, epochs, n_dropped, patient_id, logger):
         'qc_pass': True,
         'checks': {},
     }
+
+    if bad_channels:
+        qc['bad_channels_detected'] = bad_channels
+        qc['n_bad_channels'] = len(bad_channels)
 
     # Check 1: Epoch rejection rate
     total = len(epochs) + n_dropped
@@ -846,6 +929,10 @@ def process_single_file(vhdr_path, output_dir, log_dir, logger):
     logger.info(f'Resampling: {orig_sfreq} Hz -> {RESAMPLE_FREQ} Hz')
     raw.resample(RESAMPLE_FREQ, verbose='WARNING')
 
+    # ── 4b. Detect bad channels ─────────────────────────────────────────
+    logger.info('Detecting bad channels...')
+    bad_channels = detect_bad_channels(raw, logger)
+
     # ── 5. ICA artifact removal ──────────────────────────────────────────
     logger.info('Fitting ICA...')
     raw_before_ica = raw.copy()
@@ -883,6 +970,13 @@ def process_single_file(vhdr_path, output_dir, log_dir, logger):
 
     ica.apply(raw, verbose='WARNING')
     logger.info('ICA applied')
+
+    # ── 5b. Interpolate bad channels ─────────────────────────────────────
+    if raw.info['bads']:
+        n_bads = len(raw.info['bads'])
+        logger.info(f'Interpolating {n_bads} bad channel(s): {raw.info["bads"]}')
+        raw.interpolate_bads(reset_bads=True, verbose='WARNING')
+        logger.info('Bad channels interpolated')
 
     # ── 6. Extract events & create epochs ────────────────────────────────
     logger.info('Creating epochs...')
@@ -1024,7 +1118,8 @@ def process_single_file(vhdr_path, output_dir, log_dir, logger):
 
     # ── 10b. QC checks (Tech Work §6) ─────────────────────────────────
     logger.info('Running QC checks...')
-    qc_result = run_qc_checks(raw, epochs, n_dropped, patient_id, logger)
+    qc_result = run_qc_checks(raw, epochs, n_dropped, patient_id, logger,
+                              bad_channels=bad_channels)
 
     # Save report
     output_dir = Path(output_dir)
